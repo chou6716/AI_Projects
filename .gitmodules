@@ -1,0 +1,3 @@
+[submodule "meeting-action-tracker"]
+	path = meeting-action-tracker
+	url = https://github.com/chou6716/meeting-action-tracker.git
