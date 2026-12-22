@@ -4,10 +4,10 @@ A portfolio of hands-on AI engineering projects. Each project is a Git submodule
 
 ## Meeting Action Tracker
 
-[Extended Sol + Luna](https://github.com/chou6716/meeting-action-tracker/tree/48a907a47c1f91ec8284dea15403603886529e53) turns meeting notes into editable action cards. Two extractors compare tasks. When a field needs review, Sol checks all cards for related commitments. Luna verifies candidate duplicates and replacements against the full transcript.
+[D3B with up to five debate rounds](https://github.com/chou6716/meeting-action-tracker/tree/d0ffa411d8e7fe6ff22018bf709bcc650814dbef) turns meeting notes into editable action cards. Two extractors debate disputed cards until they agree or reach five rounds. Sol checks remaining flags and looks for related commitments. Luna verifies candidate duplicates and replacements against the full transcript.
 
-- [System diagram and design decisions](https://github.com/chou6716/meeting-action-tracker/blob/48a907a47c1f91ec8284dea15403603886529e53/PROJECT.md#current-system-design)
-- [Paired stress test and limitations](https://github.com/chou6716/meeting-action-tracker/blob/48a907a47c1f91ec8284dea15403603886529e53/evals/CROSS_CARD_STRESS.md)
+- [System diagram and design decisions](https://github.com/chou6716/meeting-action-tracker/blob/d0ffa411d8e7fe6ff22018bf709bcc650814dbef/PROJECT.md#current-system-design)
+- [Paired stress test and limitations](https://github.com/chou6716/meeting-action-tracker/blob/d0ffa411d8e7fe6ff22018bf709bcc650814dbef/evals/D3B.md)
 - [Previous hybrid with compound policy v2](https://github.com/chou6716/meeting-action-tracker/tree/85857ee5d592f7e5da968f4dce3e68c6ed7acea8)
 
 ## Set up a new computer
