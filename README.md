@@ -4,11 +4,12 @@ A portfolio of hands-on AI engineering projects. Each project is a Git submodule
 
 ## Meeting Action Tracker
 
-[Meeting Action Tracker · D3B and Graph 10K](https://github.com/chou6716/meeting-action-tracker/tree/14d8dc688dd3209c1a47056bde96605517be262e) turns meeting notes into editable action cards. Two extractors debate disputed cards until they agree or reach five rounds. Sol checks remaining flags and looks for related commitments. Luna checks duplicates and replacements against the full transcript. Graph 10K splits oversized requests and reconciles overlapping decisions.
+[Meeting Action Tracker · D3B and Graph 10K](https://github.com/chou6716/meeting-action-tracker/tree/5a294fd8f5fafd2c892469cac37904e8f9c456c5) turns meeting notes into editable action cards. Two extractors debate disputed cards until they agree or reach five rounds. Sol checks remaining flags and looks for related commitments. Luna checks duplicates and replacements against the full transcript. Graph 10K splits oversized requests and reconciles overlapping decisions.
 
-- [Run the local MVP](https://github.com/chou6716/meeting-action-tracker/blob/14d8dc688dd3209c1a47056bde96605517be262e/START.md) · [Automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
-- [System diagram and design decisions](https://github.com/chou6716/meeting-action-tracker/blob/14d8dc688dd3209c1a47056bde96605517be262e/PROJECT.md#current-system-design)
-- [Paired stress test and limitations](https://github.com/chou6716/meeting-action-tracker/blob/14d8dc688dd3209c1a47056bde96605517be262e/evals/GRAPH_BATCHING.md)
+- [Run the local MVP](https://github.com/chou6716/meeting-action-tracker/blob/5a294fd8f5fafd2c892469cac37904e8f9c456c5/START.md) · [Automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
+- [System diagram and design decisions](https://github.com/chou6716/meeting-action-tracker/blob/5a294fd8f5fafd2c892469cac37904e8f9c456c5/PROJECT.md#current-system-design)
+- [Paired stress test and limitations](https://github.com/chou6716/meeting-action-tracker/blob/5a294fd8f5fafd2c892469cac37904e8f9c456c5/evals/GRAPH_BATCHING.md)
+- [MVP release policy](https://github.com/chou6716/meeting-action-tracker/blob/5a294fd8f5fafd2c892469cac37904e8f9c456c5/evals/RELEASE_POLICY.md) and [manual release checks](https://github.com/chou6716/meeting-action-tracker/actions/workflows/release-policy.yml)
 - [Previous hybrid with compound policy v2](https://github.com/chou6716/meeting-action-tracker/tree/85857ee5d592f7e5da968f4dce3e68c6ed7acea8)
 
 ## Set up a new computer
