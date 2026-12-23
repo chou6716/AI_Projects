@@ -4,10 +4,11 @@ A portfolio of hands-on AI engineering projects. Each project is a Git submodule
 
 ## Meeting Action Tracker
 
-[D3B with up to five debate rounds](https://github.com/chou6716/meeting-action-tracker/tree/22ee362878cb5474cabc32e81cef672d1b4e8b05) turns meeting notes into editable action cards. Two extractors debate disputed cards until they agree or reach five rounds. Sol checks remaining flags and looks for related commitments. Luna verifies candidate duplicates and replacements against the full transcript.
+[Meeting Action Tracker · D3B and Graph 10K](https://github.com/chou6716/meeting-action-tracker/tree/14d8dc688dd3209c1a47056bde96605517be262e) turns meeting notes into editable action cards. Two extractors debate disputed cards until they agree or reach five rounds. Sol checks remaining flags and looks for related commitments. Luna checks duplicates and replacements against the full transcript. Graph 10K splits oversized requests and reconciles overlapping decisions.
 
-- [System diagram and design decisions](https://github.com/chou6716/meeting-action-tracker/blob/22ee362878cb5474cabc32e81cef672d1b4e8b05/PROJECT.md#current-system-design)
-- [Paired stress test and limitations](https://github.com/chou6716/meeting-action-tracker/blob/22ee362878cb5474cabc32e81cef672d1b4e8b05/evals/D3B.md)
+- [Run the local MVP](https://github.com/chou6716/meeting-action-tracker/blob/14d8dc688dd3209c1a47056bde96605517be262e/START.md) · [Automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
+- [System diagram and design decisions](https://github.com/chou6716/meeting-action-tracker/blob/14d8dc688dd3209c1a47056bde96605517be262e/PROJECT.md#current-system-design)
+- [Paired stress test and limitations](https://github.com/chou6716/meeting-action-tracker/blob/14d8dc688dd3209c1a47056bde96605517be262e/evals/GRAPH_BATCHING.md)
 - [Previous hybrid with compound policy v2](https://github.com/chou6716/meeting-action-tracker/tree/85857ee5d592f7e5da968f4dce3e68c6ed7acea8)
 
 ## Set up a new computer
