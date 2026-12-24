@@ -4,12 +4,15 @@ A portfolio of hands-on AI engineering projects. Each project is a Git submodule
 
 ## Meeting Action Tracker
 
-[Meeting Action Tracker · D3B and Graph 10K](https://github.com/chou6716/meeting-action-tracker/tree/5a294fd8f5fafd2c892469cac37904e8f9c456c5) turns meeting notes into editable action cards. Two extractors debate disputed cards until they agree or reach five rounds. Sol checks remaining flags and looks for related commitments. Luna checks duplicates and replacements against the full transcript. Graph 10K splits oversized requests and reconciles overlapping decisions.
+[Meeting Action Tracker · D3B-3 with SOL recovery](https://github.com/chou6716/meeting-action-tracker/tree/ff91b8baf84738f9431f8c503317a7a15807cb0a) turns meeting notes into editable action cards. Two extractors debate disputed cards for up to three rounds. If one or both time out, SOL uses the original transcript and any surviving draft. SOL also repairs unsupported questions and directs unresolved items to human review. Luna checks duplicate candidates in Graph 10K batches. Each traced request links to its OpenAI trace.
 
-- [Run the local MVP](https://github.com/chou6716/meeting-action-tracker/blob/5a294fd8f5fafd2c892469cac37904e8f9c456c5/START.md) · [Automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
-- [System diagram and design decisions](https://github.com/chou6716/meeting-action-tracker/blob/5a294fd8f5fafd2c892469cac37904e8f9c456c5/PROJECT.md#current-system-design)
-- [Paired stress test and limitations](https://github.com/chou6716/meeting-action-tracker/blob/5a294fd8f5fafd2c892469cac37904e8f9c456c5/evals/GRAPH_BATCHING.md)
-- [MVP release policy](https://github.com/chou6716/meeting-action-tracker/blob/5a294fd8f5fafd2c892469cac37904e8f9c456c5/evals/RELEASE_POLICY.md) and [manual release checks](https://github.com/chou6716/meeting-action-tracker/actions/workflows/release-policy.yml)
+The private MVP completed 500 of 500 synthetic meetings in one live comparison, with 97.58% task precision and 99.51% recall. Recovery was tested separately with simulated timeouts. Human review remains part of the workflow.
+
+- [Run the local MVP](https://github.com/chou6716/meeting-action-tracker/blob/ff91b8baf84738f9431f8c503317a7a15807cb0a/START.md) · [Automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
+- [System diagram and design decisions](https://github.com/chou6716/meeting-action-tracker/blob/ff91b8baf84738f9431f8c503317a7a15807cb0a/PROJECT.md#current-system-design)
+- [500-meeting benchmark and limitations](https://github.com/chou6716/meeting-action-tracker/blob/ff91b8baf84738f9431f8c503317a7a15807cb0a/evals/SOL_RECOVERY.md)
+- [Trace and recovery guide](https://github.com/chou6716/meeting-action-tracker/blob/ff91b8baf84738f9431f8c503317a7a15807cb0a/RUN.md#openai-traces)
+- [MVP release policy](https://github.com/chou6716/meeting-action-tracker/blob/ff91b8baf84738f9431f8c503317a7a15807cb0a/evals/RELEASE_POLICY.md) and [manual release checks](https://github.com/chou6716/meeting-action-tracker/actions/workflows/release-policy.yml)
 - [Previous hybrid with compound policy v2](https://github.com/chou6716/meeting-action-tracker/tree/85857ee5d592f7e5da968f4dce3e68c6ed7acea8)
 
 ## Set up a new computer
