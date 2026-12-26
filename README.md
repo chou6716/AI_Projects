@@ -4,18 +4,34 @@ A portfolio of hands-on AI engineering projects. Each project is a Git submodule
 
 ## Meeting Action Tracker
 
-[Meeting Action Tracker](https://github.com/chou6716/meeting-action-tracker/tree/v1.0.0-rc.1) is a local web app for reviewing commitments from structured meetings. The organizer checks the source, corrects assignments and exports a follow-up to Word, Excel or PDF.
+[Meeting Action Tracker](https://github.com/chou6716/meeting-action-tracker/tree/v1.0.0-rc.2) is a local web app for reviewing commitments from structured meetings. I built it to answer a practical question. How much time can an organizer save preparing a follow-up while still checking who agreed to do what?
 
-**Private MVP release candidate v1.0.0-rc.1** freezes the tracker and its evaluation evidence. Two extractors compare their results. SOL handles review and recovery. Terra checks potential duplicates. Suggestions can still appear as tasks, so the organizer should verify the final list.
+**Private MVP candidate v1.0.0-rc.2** runs locally. The source and evaluation summaries are public. The app recommends up to 7,000 input tokens and warns above that point. Organizers can still process longer transcripts.
 
-In a trial with ten synthetic meetings, one tester averaged 871.4 seconds reading each transcript alone and 85.6 seconds using the assisted workflow through export. The financial model lets readers vary adoption and the share of time reused. These projections do not establish payroll savings.
+### Why the organizer makes the final decision
 
-- [Release notes and scope](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/RELEASE_CANDIDATE.md)
-- [Setup and offline tests](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/RUN.md)
-- [Known limitations](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/evals/CHECKPOINT_03.md)
-- [Human testing and timing method](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/evals/uat/README.md)
-- [Interactive dashboard](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/evals/uat/Meeting-value.html) and [Excel financial model](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/evals/uat/Meeting-value.xlsx)
-- [Earlier engineering case study](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/CASE_STUDY.md) and [automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
+Two extractors compare their answers. SOL handles review and recovery, and Terra checks possible duplicates. In one conversational test, both extractors agreed that a suggestion about safety training was a task. Nobody had accepted it. That failure shaped the review workflow. Organizers can inspect source passages, correct assignments and separate resolved, removed and unresolved items before sharing a follow-up.
+
+### What the tests showed
+
+| Evidence | Result | Limitation |
+|---|---|---|
+| 40 automated synthetic meetings | 120 of 122 returned cards matched all 120 reference commitments. | The meetings emphasized explicit commitments. The 233 questions were ungraded. |
+| 10 separate synthetic meetings reviewed by one tester | Reading alone averaged 871.4 seconds. The assisted workflow through export averaged 85.6 seconds. | Manual drafting was excluded. Repeated exposure and repetitive dialogue could affect timing. |
+| Business model | The observed difference averaged 13.1 minutes and API charges averaged $0.06906 per meeting. | Actual productivity depends on adoption and how people reuse the time. |
+
+### Reproduce the work
+
+Try the saved sample without an API key. Select a task to inspect the supporting words, edit an owner, and preview how the change carries into the exported follow-up. Download the dashboard to explore the financial assumptions offline.
+
+- [Release notes and scope](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/RELEASE_CANDIDATE.md)
+- [Setup and offline tests](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/RUN.md)
+- [Known limitations](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/CHECKPOINT_03.md)
+- [Human testing and timing method](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/uat/README.md)
+- [Interactive dashboard](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/uat/Meeting-value.html) and [Excel financial model](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/uat/Meeting-value.xlsx)
+- [Input length experiment](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/checkpoint-02-tokens/README.md) with the earlier 10,000-token recommendation
+- [Verified candidate build](https://github.com/chou6716/meeting-action-tracker/actions/runs/52018250489)
+- [Earlier engineering case study](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/CASE_STUDY.md) and [automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
 
 ## Set up a new computer
 
