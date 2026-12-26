@@ -4,18 +4,18 @@ A portfolio of hands-on AI engineering projects. Each project is a Git submodule
 
 ## Meeting Action Tracker
 
-[Meeting Action Tracker](https://github.com/chou6716/meeting-action-tracker/tree/checkpoint-01) is a private web MVP for turning notes into tasks with owners, deadlines and supporting quotes. The organizer can correct and resolve each item before sharing it.
+[Meeting Action Tracker](https://github.com/chou6716/meeting-action-tracker/tree/v1.0.0-rc.1) is a local web app for reviewing commitments from structured meetings. The organizer checks the source, corrects assignments and exports a follow-up to Word, Excel or PDF.
 
-**The engineering question** — How do you find the tasks an AI system leaves out? In a 20-meeting synthetic stress test, an earlier build returned 248 correct cards out of 252. Four meetings failed. Across all 440 expected tasks, recall fell to 56.36%. The project documents how timeout recovery, duplicate screening and human review interact.
+**Private MVP release candidate v1.0.0-rc.1** freezes the tracker and its evaluation evidence. Two extractors compare their results. SOL handles review and recovery. Terra checks potential duplicates. Suggestions can still appear as tasks, so the organizer should verify the final list.
 
-- [Case study, presentation outline and interview questions](https://github.com/chou6716/meeting-action-tracker/blob/checkpoint-01/CASE_STUDY.md)
-- [Architecture timeline and evidence index](https://github.com/chou6716/meeting-action-tracker/blob/checkpoint-01/CHECKPOINT.md)
-- [Live stress tests and offline projections](https://github.com/chou6716/meeting-action-tracker/blob/checkpoint-01/evals/CHECKPOINT_01.md)
-- [Separate 500-meeting synthetic comparison](https://github.com/chou6716/meeting-action-tracker/blob/checkpoint-01/evals/SOL_RECOVERY.md)
-- [System diagram](https://github.com/chou6716/meeting-action-tracker/blob/checkpoint-01/PROJECT.md#current-system-design) · [Run locally](https://github.com/chou6716/meeting-action-tracker/blob/checkpoint-01/START.md) · [Tracing](https://github.com/chou6716/meeting-action-tracker/blob/checkpoint-01/RUN.md#openai-traces)
-- [Release criteria](https://github.com/chou6716/meeting-action-tracker/blob/checkpoint-01/evals/RELEASE_POLICY.md) · [Automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
+In a trial with ten synthetic meetings, one tester averaged 871.4 seconds reading each transcript alone and 85.6 seconds using the assisted workflow through export. The financial model lets readers vary adoption and the share of time reused. These projections do not establish payroll savings.
 
-The submodule pins the private D3B-3 app with SOL recovery and dynamic Luna batching. The [workload-aware prototype](https://github.com/chou6716/meeting-action-tracker/tree/checkpoint-01-shadow) has only been evaluated offline. The portfolio tag **checkpoint-01** preserves the matching project pointer.
+- [Release notes and scope](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/RELEASE_CANDIDATE.md)
+- [Setup and offline tests](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/RUN.md)
+- [Known limitations](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/evals/CHECKPOINT_03.md)
+- [Human testing and timing method](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/evals/uat/README.md)
+- [Interactive dashboard](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/evals/uat/Meeting-value.html) and [Excel financial model](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/evals/uat/Meeting-value.xlsx)
+- [Earlier engineering case study](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.1/CASE_STUDY.md) and [automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
 
 ## Set up a new computer
 
