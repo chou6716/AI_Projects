@@ -1,3 +1,7 @@
 [submodule "meeting-action-tracker"]
 	path = meeting-action-tracker
 	url = https://github.com/chou6716/meeting-action-tracker.git
+[submodule "ai-business-intelligence-agent"]
+	path = ai-business-intelligence-agent
+	url = https://github.com/chou6716/ai-business-intelligence-agent.git
+	update = none
