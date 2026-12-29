@@ -4,9 +4,9 @@ A portfolio of hands-on AI engineering projects. Each project is a Git submodule
 
 ## Meeting Action Tracker
 
-[Meeting Action Tracker](https://github.com/chou6716/meeting-action-tracker/tree/v1.0.0-rc.2) is a local web app for reviewing commitments from structured meetings. I built it to answer a practical question. How much time can an organizer save preparing a follow-up while still checking who agreed to do what?
+[Meeting Action Tracker](https://github.com/chou6716/meeting-action-tracker/tree/portfolio-freeze-01) is a local web app for reviewing commitments from structured meetings. I built it to answer a practical question. How much time can an organizer save preparing a follow-up while still checking who agreed to do what?
 
-**Private MVP candidate v1.0.0-rc.2** runs locally. The source and evaluation summaries are public. The app recommends up to 7,000 input tokens and warns above that point. Organizers can still process longer transcripts.
+**Portfolio freeze 01** runs locally. The source and evaluation summaries are public. The app recommends up to 5,000 input tokens and warns above that point. Organizers can still process longer transcripts.
 
 ### Why the organizer makes the final decision
 
@@ -24,22 +24,25 @@ Two extractors compare their answers. SOL handles review and recovery, and Terra
 
 Try the saved sample without an API key. Select a task to inspect the supporting words, edit an owner, and preview how the change carries into the exported follow-up. Download the dashboard to explore the financial assumptions offline.
 
-- [Release notes and scope](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/RELEASE_CANDIDATE.md)
-- [Setup and offline tests](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/RUN.md)
-- [Known limitations](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/CHECKPOINT_03.md)
-- [Human testing and timing method](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/uat/README.md)
-- [Interactive dashboard](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/uat/Meeting-value.html) and [Excel financial model](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/uat/Meeting-value.xlsx)
-- [Input length experiment](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/evals/checkpoint-02-tokens/README.md) with the earlier 10,000-token recommendation
-- [Verified candidate build](https://github.com/chou6716/meeting-action-tracker/actions/runs/52018250489)
-- [Earlier engineering case study](https://github.com/chou6716/meeting-action-tracker/blob/v1.0.0-rc.2/CASE_STUDY.md) and [automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
+- [Freeze notes and scope](https://github.com/chou6716/meeting-action-tracker/blob/portfolio-freeze-01/PORTFOLIO_FREEZE.md)
+- [Executive and master PowerPoint decks](https://github.com/chou6716/meeting-action-tracker/tree/portfolio-freeze-01/presentations)
+- [Setup and offline tests](https://github.com/chou6716/meeting-action-tracker/blob/portfolio-freeze-01/RUN.md)
+- [Known limitations](https://github.com/chou6716/meeting-action-tracker/blob/portfolio-freeze-01/evals/CHECKPOINT_03.md)
+- [Human testing and timing method](https://github.com/chou6716/meeting-action-tracker/blob/portfolio-freeze-01/evals/uat/README.md)
+- [Interactive dashboard](https://github.com/chou6716/meeting-action-tracker/blob/portfolio-freeze-01/evals/uat/Meeting-value.html) and [Excel financial model](https://github.com/chou6716/meeting-action-tracker/blob/portfolio-freeze-01/evals/uat/Meeting-value.xlsx)
+- [Input length experiment](https://github.com/chou6716/meeting-action-tracker/blob/portfolio-freeze-01/evals/checkpoint-02-tokens/README.md) with the earlier 10,000-token recommendation
+- [Historical RC2 build](https://github.com/chou6716/meeting-action-tracker/actions/runs/52018250489)
+- [Earlier engineering case study](https://github.com/chou6716/meeting-action-tracker/blob/portfolio-freeze-01/CASE_STUDY.md) and [automated builds](https://github.com/chou6716/meeting-action-tracker/actions/workflows/mvp.yml)
 
 ## Set up a new computer
 
 Install Git and Python 3.10 or later with virtual environment support. Clone the portfolio and enter the tracker.
 
 ```sh
-git clone --recurse-submodules https://github.com/chou6716/AI_Projects.git
-cd AI_Projects/meeting-action-tracker
+git clone https://github.com/chou6716/AI_Projects.git
+cd AI_Projects
+git submodule update --init -- meeting-action-tracker
+cd meeting-action-tracker
 ```
 
 On Windows PowerShell, use the virtual environment's Python directly.
